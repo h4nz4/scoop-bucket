@@ -1,13 +1,13 @@
 {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Fast vanity address generator for Tor v3 onion services (CPU and GPU)",
     "homepage": "https://github.com/h4nz4/vanitor",
     "license": "MIT|Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/h4nz4/vanitor/releases/download/v0.2.2/vanitor-v0.2.2-windows-x64.zip",
-            "hash": "cb1bb330c3763cf128975206e8ad8573d4536fdf8f85cf5b4cbf28a12d68a29f",
-            "extract_dir": "vanitor-v0.2.2-windows-x64"
+            "url": "https://github.com/h4nz4/vanitor/releases/download/v0.2.3/vanitor-v0.2.3-windows-x64.zip",
+            "hash": "b0d8b1cb4df2b9a3d7f86fb8597c33087f36d6fc0f83c1adbd5d72847a956947",
+            "extract_dir": "vanitor-v0.2.3-windows-x64"
         }
     },
     "bin": "vanitor.exe",
